@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ciprian Danila | Personal Portfolio</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <!-- Pure CSS Theme Switcher Engine Trigger -->
+  <input type="checkbox" id="theme-toggle" class="theme-toggle-checkbox" aria-label="Toggle dark mode">
+
+  <!-- Fixed Navbar -->
+  <header id="navbar">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#welcome-section">Home</a>
+      <a href="#project-section">Projects</a>
+      <a href="#contact-section">Contact</a>
+      <a id="profile-link" href="https://github.com/cipdanila" target="_blank" rel="noopener noreferrer">
+        GitHub <span class="sr-only">(opens in a new tab)</span>
+      </a>
+      
+      <!-- Theme Switcher Visual Button -->
+      <label for="theme-toggle" class="theme-toggle-label" title="Toggle Light/Dark Theme" aria-hidden="true">
+        <span class="theme-toggle-icon"></span>
+      </label>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Welcome Section (Hero) -->
+    <section id="welcome-section" class="welcome-section">
+      <div class="welcome-content">
+        <h1>Hi, I'm Ciprian Danila</h1>
+        <p>A passionate web developer building responsive, clean, and highly accessible digital experiences.</p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="project-section" class="projects-section">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        
+        <!-- Project 1: Solar System Simulator -->
+        <article class="project-tile">
+          <div class="project-info">
+            <h3>Heliocentric Solar System Simulator 🌌</h3>
+            <p>A premium, interactive astronomical interface created entirely with semantic HTML5 and advanced CSS3. Features a pure CSS zoom system, a label-routed telemetry dashboard (No-JS), and nested multi-orbital mechanics modeled after the Copou Astronomical Observatory configurations.</p>
+          </div>
+          <div class="project-actions">
+            <a class="project-link" href="https://cipdanila.github.io/solar-system/" target="_blank" rel="noopener noreferrer">
+              Launch Simulator <span class="sr-only">(opens live preview in a new tab)</span>
+            </a>
+            <a class="project-link project-link-secondary" href="https://github.com/cipdanila/solar-system" target="_blank" rel="noopener noreferrer">
+              View Source <span class="sr-only">(opens repository in a new tab)</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2: Interactive CSS House Painting -->
+        <article class="project-tile">
+          <div class="project-info">
+            <h3>Interactive CSS House Painting (Bojdeuca Ticău) 🏠</h3>
+            <p>A digital artwork merging City Skyline mechanics with traditional Romanian architecture. Features interactive 3D window and door animations via advanced <code>:has()</code> triggers, a No-JS day/night environment engine, and procedural light physics. Fully optimized for vestibular safety.</p>
+          </div>
+          <div class="project-actions">
+            <a class="project-link" href="https://cipdanila.github.io/css-house-painting/" target="_blank" rel="noopener noreferrer">
+              Open Artwork <span class="sr-only">(opens live preview in a new tab)</span>
+            </a>
+            <a class="project-link project-link-secondary" href="https://github.com/cipdanila/css-house-painting" target="_blank" rel="noopener noreferrer">
+              View Source <span class="sr-only">(opens repository in a new tab)</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3: Iasi Eco-Mobility Landing Page -->
+        <article class="project-tile">
+          <div class="project-info">
+            <h3>Iasi Eco-Mobility — Copou E-Bike 🚲</h3>
+            <p>An accessibility-first product marketing landing page optimized for automated validation. Employs a No-JS responsive hamburger menu navigation, an advanced pure CSS dynamic top-focus pricing engine driven by sibling combinators, and high-contrast styling tokens.</p>
+          </div>
+          <div class="project-actions">
+            <a class="project-link" href="https://cipdanila.github.io/product-landing-page/" target="_blank" rel="noopener noreferrer">
+              Visit Page <span class="sr-only">(opens live preview in a new tab)</span>
+            </a>
+            <a class="project-link project-link-secondary" href="https://github.com/cipdanila/product-landing-page" target="_blank" rel="noopener noreferrer">
+              View Source <span class="sr-only">(opens repository in a new tab)</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 4: Future Roadmap (Coming Soon Placeholder) -->
+        <article class="project-tile project-tile-future">
+          <div class="project-info">
+            <h3>More Projects Coming Soon 🚀</h3>
+            <p class="future-text">Currently leveling up engineering capabilities! Upcoming advanced applications are under active roadmap architecture as I progress through the <strong>JavaScript Algorithms & Data Structures</strong> and <strong>Front-End Development Libraries</strong> curricula.</p>
+          </div>
+          <div class="future-badge">
+            <span>JS & React Roadmap</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact-section" class="contact-section">
+      <h2>Let's connect</h2>
+      <p>Whether you want to discuss a project or just say hi, drop me an email.</p>
+      <div class="contact-links">
+        <a href="mailto:ciprian.danila@yahoo.com" class="contact-btn">
+          Email Me
+        </a>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
